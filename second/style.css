@@ -1,0 +1,94 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+    padding: 50px 60px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image: url("https://cdn.cosmos.so/6c5022fc-4e77-4d9f-a83f-b96391f95481?format=jpeg");
+    background-size: cover;
+}
+
+
+header{
+    margin-top: 20px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1{
+    font-size: 24px;
+    font-weight: 100;
+}
+
+nav a{
+    padding: 10px;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.674);
+    border-radius: 10px;
+    transition: all ease 0.3s;
+}
+
+nav a:hover{
+    background-color: rgba(240, 248, 255, 0.123);
+    border-radius: 10px;
+}
+
+section{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.card{
+    height: fit-content;
+    padding: 30px;
+    width: 20%;
+    background-color: rgba(220, 20, 60, 0.192);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card div{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.card button{
+    font-size: 14px;
+    margin-top: 10px;
+    padding: 10px 70px;
+    background-color: transparent;
+    outline: none;
+    border: 1px solid black;
+    border-radius: 50px;
+    transition: all ease 0.3s;
+}
+
+.card button:hover{
+    background-color: black;
+    color: aliceblue;
+}
